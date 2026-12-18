@@ -26,7 +26,7 @@ from constants.shot_calculator_constants import (
     get_hub_center,
     get_hub_reset_pose,
 )
-from subsystems.device_config import check_signal_status, configure_device
+from utils.device_config import check_signal_status, configure_device
 
 
 class SwerveDrivetrain(Subsystem, swerve.SwerveDrivetrain):
