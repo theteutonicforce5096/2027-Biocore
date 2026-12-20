@@ -60,8 +60,7 @@ class RobotContainer:
 
         def stick_button(button):
             return lambda: not DriverStation.isAutonomousEnabled() and button()
-        # TODO: Do not forget to add back in known position reset button
-        # TODO: Find a better way to make the command only run in Teleop
+            
         self.drivetrain.setDefaultCommand(
             self.drivetrain.get_operator_drive_command(
                 stick_button(lambda: self.controller.getLeftTriggerAxis() > self._TRIGGER_DEADBAND),
