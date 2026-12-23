@@ -6,7 +6,7 @@
 [tool.robotpy]
 
 # Version of robotpy this project depends on
-robotpy_version = "2026.2.2"
+robotpy_version = "2027.1.0b1"
 
 # Which optional robotpy components should be installed?
 # -> equivalent to `pip install robotpy[extra1, ...]
@@ -25,8 +25,8 @@ components = [
 requires = [
     "phoenix6",
     # "robotpy-rev",
-    "robotpy-pathplannerlib",
-    "photonlibpy == 2026.3.2"
+    "robotpy-pathplannerlib"
+    # "photonlibpy == 2026.3.2"
 ]
 
 # Enables Isolated Test Mode

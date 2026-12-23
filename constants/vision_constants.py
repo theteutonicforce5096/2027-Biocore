@@ -2,7 +2,7 @@ from math import pi
 from typing import Callable
 
 from phoenix6 import swerve
-from wpimath.geometry import Pose2d
+# from wpimath.geometry import Pose2d
 
 from constants.swerve_drivetrain_constants import SwerveDrivetrainConstants
 from subsystems.vision import Vision
@@ -42,7 +42,7 @@ class VisionConstants:
         add_vision_measurement,
         get_current_swerve_state: Callable[[], swerve.SwerveDrivetrain.SwerveDriveState],
         get_robot_tilt: Callable[[], tuple[float, float]],
-        set_camera_pose: Callable[[str, Pose2d], None],
+        set_camera_pose: Callable[[str], None],
     ) -> Vision:
         """
         Create a Vision subsystem instance using the configured constant values.
@@ -67,7 +67,7 @@ class VisionConstants:
             get_current_swerve_state,
             get_robot_tilt,
             set_camera_pose,
-            SwerveDrivetrainConstants._field_type,
+           # SwerveDrivetrainConstants._field_type,
             cls._linear_std_dev_baseline,
             cls._angular_std_dev_baseline,
             cls._camera_std_dev_factors,
